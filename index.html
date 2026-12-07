@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SOLE — Premium Sneakers</title>
+  <meta name="description" content="Small-batch premium sneakers. Free shipping over $100 and 30-day returns." />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    try {
+      var t = localStorage.getItem("sole-theme");
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) { }
+  </script>
+</head>
+
+<body>
+  <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+    <defs>
+      <symbol id="s" viewBox="0 0 420 200">
+        <path class="a"
+          d="M36 142C30 112 36 84 50 70 62 60 82 66 96 74 110 80 124 74 136 62L156 44C166 40 176 44 184 52L214 84C232 100 270 104 306 112 346 120 384 124 392 142Z" />
+        <path class="b" d="M36 142C30 112 36 84 50 70 58 63 68 63 78 67L86 142Z" />
+        <path class="b" d="M296 108C340 118 384 124 392 142H300C304 132 302 118 296 108Z" />
+        <path class="c" d="M118 142L196 96 220 100 160 142Z" />
+        <path class="lc" d="M186 70L202 54M198 84L214 68M218 96L236 82M244 104L262 92" stroke-width="6"
+          stroke-linecap="round" />
+        <path class="d" d="M26 138H398C402 158 384 176 358 176H66C44 176 28 160 26 138Z" />
+        <path class="c" d="M32 158H392C388 168 376 176 358 176H66C48 176 36 168 32 158Z" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <nav class="nav" id="nav">
+    <a class="logo" href="#/">SOLE</a>
+    <ul class="links">
+      <li><a href="#/shop">Shop</a></li>
+      <li><a href="#/about">Our story</a></li>
+      <li><a href="#/help">Help</a></li>
+      <li><a href="#/contact">Contact</a></li>
+    </ul>
+    <div class="nr">
+      <button class="ib" onclick="theme()" aria-label="Toggle dark mode">
+        ◐</button><button class="cart" onclick="openCart()" aria-label="Open cart">
+        Cart<span class="cnt" id="cnt">0</span></button><button class="ib burger"
+        onclick="$('nav').classList.toggle('open')" aria-label="Menu">
+        ☰
+      </button>
+    </div>
+  </nav>
+
+  <main id="app">
+    <noscript>
+      <p class="empty">This site needs JavaScript to run.</p>
+    </noscript>
+  </main>
+
+  <footer>
+    <div class="ftop">
+      <div>
+        <a class="logo" href="#/">SOLE</a>
+        <p>
+          Premium sneakers for people who move differently. Made with care,
+          delivered worldwide.
+        </p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#/shop">All sneakers</a></li>
+          <li><a href="#/shop/Running">Running</a></li>
+          <li><a href="#/shop/Casual">Casual</a></li>
+          <li><a href="#/shop/Basketball">Basketball</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#/help">Shipping and returns</a></li>
+          <li><a href="#/help">Size guide</a></li>
+          <li><a href="#/contact">Contact us</a></li>
+          <li><a href="#/about">Our story</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul>
+          <li>
+            <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          </li>
+          <li>
+            <a href="https://x.com" target="_blank" rel="noopener">X (Twitter)</a>
+          </li>
+          <li>
+            <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+          </li>
+          <li>
+            <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="fb">
+      <span>© 2026 SOLE. All rights reserved.</span><span>Made for sneakerheads.</span>
+    </div>
+  </footer>
+
+  <div class="ov" id="ov" onclick="closeAll()"></div>
+  <aside class="dr" id="dr" aria-label="Shopping cart">
+    <div class="dh">
+      <h3>Your cart</h3>
+      <button class="x" onclick="closeAll()" aria-label="Close cart">
+        ✕
+      </button>
+    </div>
+    <div class="db" id="cb"></div>
+    <div class="df">
+      <div id="stx"></div>
+      <div class="sb"><i id="sbar"></i></div>
+      <div class="row" style="margin: 0 0 14px; font-size: 17px">
+        <span>Subtotal</span><b id="tot">$0</b>
+      </div>
+      <button class="btn full" onclick="go()">Checkout</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
